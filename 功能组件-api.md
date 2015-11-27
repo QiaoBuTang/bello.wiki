@@ -26,10 +26,14 @@
 
 ## api(暂时只写针对选择学校组件的)
 
-* `data-name`: Array example: [null, "university", "college"]
+* `data-name`: Array
+
+    example: [null, "university", "college"]
 
     data-name 用于组件决定组件自动插入的 input 的 name，如果为 null，则插入的 input 会自动忽略这个 field
 
-* `data-value`: Array|不填 example: ["", "5319c41fe4b0bc06f9cf4f42", "5319c41fe4b0bc06f9cf4f56"]
+* `data-value`: Array|不填
+
+    example: ["", "5319c41fe4b0bc06f9cf4f42", "5319c41fe4b0bc06f9cf4f56"]
 
     组件的初始值，按照选择多级菜单的顺序填写，一般用于表单的回填
